@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
-        uses: openai/fence@3adf166ea8ce0825b368ec4344b084f4875458e2 # pin@v0.14.0
+        uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
 
       - name: unlock on merge
         uses: grantbirki/branch-deploy@28757ee7b24197706e319f6cdc51e45a0d6bacdc # pin@v12.5.0
